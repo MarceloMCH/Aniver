@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="ANiver.Domain/Aniver.Domain.csproj" />
+  <Project Path="Aniver.EFCore/Aniver.EFCore.csproj" />
+  <Project Path="Aniver/Aniver.Console.csproj" />
+</Solution>
